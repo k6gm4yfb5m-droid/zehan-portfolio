@@ -401,3 +401,6 @@
 @media(max-width:575px){.award-section{padding:20px;margin:20px 0 28px}.award-details{grid-template-columns:1fr}.award-heading h2{font-size:22px}}
 
 .cv-download-section{margin:32px 0;padding:24px;background:#181818;border-radius:12px}.cv-download-section h2{font-size:24px;margin:12px 0 22px}.cv-language-cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}.cv-language-cards h3{font-size:20px}.cv-language-cards p{font-size:14px;color:#b3b3b3;margin:8px 0 16px}.cv-language-cards a{display:inline-block;font-size:14px;margin:0 16px 12px 0;color:#1ed760;text-decoration:underline;text-underline-offset:4px}.cv-language-cards a:focus-visible{outline:2px solid #fff;outline-offset:4px}@media(max-width:575px){.cv-language-cards{grid-template-columns:1fr;gap:12px}.cv-download-section{padding:20px}}
+@media(max-width:575px){.topbar .top-right{gap:4px}.topbar .portfolio-pdf-top{padding-inline:8px}}
+
+@media(max-width:575px){.topbar{gap:6px;padding-inline:12px}}
