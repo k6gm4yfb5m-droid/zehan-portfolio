@@ -179,7 +179,8 @@
     { id: 'education', zh: '数据可视化设计 · 硕士', en: 'Design for Data Visualisation · MA', keywords: '教育 硕士 数据 可视化 伦敦 艺术 大学 ual master design for data visualisation visualization 2025 2026' },
     { id: 'skills', zh: '设计能力 · 视觉、信息与 AI', en: 'Creative toolkit · Design, data & AI', keywords: '技能 平面 品牌 文化 符号 数据 可视化 分析 网页 设计 音乐 ai aigc illustrator photoshop vibe coding codex workbuddy graphic brand cultural symbol visualisation visualization analyst web music skills tools' },
     { id: 'languages', zh: '普通话 · 英语 · 粤语', en: 'Mandarin · English · Cantonese', keywords: '语言 普通话 英语 粤语 language mandarin chinese english cantonese' },
-    { id: 'contact', zh: '电话与邮箱 · 联系方式', en: 'Phone & email · Contact', keywords: '联系 电话 邮箱 contact phone email 13590303906 7536345069 qq gmail' }
+    { id: 'awards', zh: 'London Design Awards 2026 · 银奖', en: 'London Design Awards 2026 · Silver Winner', keywords: '奖项 获奖 银奖 awards silver london Mapping the Pain Points poster' },
+    { id: 'contact', zh: '电话与邮箱 · 联系方式', en: 'Phone & email · Contact', keywords: '联系 电话 邮箱 contact phone email 13590303906 7536345069 44421061 香港 hong kong qq gmail' }
   ];
   function renderSearch() {
     const query = $('#search').value.trim().toLowerCase();
